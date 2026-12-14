@@ -1,707 +1,856 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-<title>Solar Connector | Bespoke Funding for Commercial & Industrial Solar EPCs</title>
-<meta name="description" content="Solar Connector connects EPCs to bespoke funding for commercial and industrial solar projects. Power Purchase Agreements, asset finance, and structured capital solutions.">
-<meta property="og:title" content="Solar Connector | Bespoke Funding for C&I Solar EPCs">
-<meta property="og:description" content="Connecting EPCs to bespoke funding for commercial and industrial solar projects. PPA, asset finance, and structured capital.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Solar Connector — Access to Zero-Capex C&amp;I Solar Finance, Turnkey EPC &amp; IPP Funding</title>
+<meta name="description" content="Solar Connector provides access to zero-capex finance for C&amp;I solar, a full turnkey EPC network, and specialist IPP funding. Performance and access fee on retained programmes.">
+<meta property="og:title" content="Solar Connector — Access to Zero-Capex Solar, Turnkey EPC &amp; IPP Funding">
+<meta property="og:description" content="Access to zero-capex finance for C&amp;I solar, a full turnkey EPC network, and specialist IPP funding. Performance and access fee on retained programmes.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='100%25' x2='100%25' y2='0%25'%3E%3Cstop offset='0%25' stop-color='%231e3a8a'/%3E%3Cstop offset='100%25' stop-color='%233b82f6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M28 74 L50 26 L72 74' stroke='url(%23g)' stroke-width='8' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%2314140F'/%3E%3Cpath d='M28 74 L50 26 L72 74' stroke='%23F6F4EE' stroke-width='6' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root {
---surface:#ffffff;--surface-1:#f8fafc;--surface-2:#f1f5f9;
---on-surface:#0a0f1c;--on-surface-variant:#475569;--on-surface-muted:#64748b;
---outline:#cbd5e1;--outline-variant:#e2e8f0;
---primary:#1e3a8a;--primary-hover:#1e40af;--primary-container:#dbeafe;--primary-fixed:#172554;
---accent:#f59e0b;--accent-subtle:#fffbeb;
---max:1280px;--radius:16px;--radius-sm:10px;--radius-xs:8px;
---section:6.5rem;--section-sm:4.5rem;--nav-height:76px;
---transition-base:280ms cubic-bezier(0.22,1,0.36,1);
---transition-fast:180ms cubic-bezier(0.22,1,0.36,1);
---shadow-xs:0 1px 2px rgba(10,15,28,0.04);
---shadow-sm:0 1px 3px rgba(10,15,28,0.06),0 1px 2px rgba(10,15,28,0.04);
---shadow-md:0 4px 16px rgba(10,15,28,0.07),0 1px 4px rgba(10,15,28,0.04);
---shadow-lg:0 12px 40px rgba(10,15,28,0.09),0 2px 8px rgba(10,15,28,0.04);
---shadow-xl:0 24px 64px rgba(10,15,28,0.11),0 4px 16px rgba(10,15,28,0.05);
---shadow-primary:0 4px 20px rgba(30,58,138,0.2);
---shadow-primary-lg:0 8px 32px rgba(30,58,138,0.28);
+:root{
+  --paper:#F6F4EE;
+  --paper-2:#EFEBDF;
+  --ink:#14140F;
+  --ink-soft:#2A2A22;
+  --muted:#6E6A5F;
+  --rule:#D9D3C4;
+  --accent:#B4552D;
+  --green:#1E4234;
+  --max:1340px;
+  --pad:clamp(18px,4vw,48px);
+  --nav-h:74px;
+  --ease:cubic-bezier(.22,1,.36,1);
 }
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{background:#ffffff;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:#ffffff;color:var(--on-surface);font-family:'Inter',system-ui,-apple-system,sans-serif;font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;font-size:16px}
-a{color:inherit;text-decoration:none;transition:color var(--transition-fast)}
-img{max-width:100%;height:auto;display:block}
-.wrap{width:min(var(--max),calc(100% - 48px));margin:0 auto}
-.logo-lockup{display:inline-flex;align-items:center;gap:10px;min-width:0;flex-shrink:0}
-.logo-mark{flex:0 0 auto;width:36px;height:36px}
-.wordmark{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1.05rem;letter-spacing:-0.015em;color:var(--primary);white-space:nowrap}
-.wordmark span{color:var(--on-surface-muted);font-weight:600;font-size:0.75rem;display:block;letter-spacing:0.02em;margin-top:-2px}
-.nav{position:fixed;top:0;left:0;right:0;z-index:50;border-bottom:1px solid transparent;background:rgba(255,255,255,0.88);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:border-color var(--transition-base),box-shadow var(--transition-base),background var(--transition-base)}
-.nav.scrolled{border-bottom-color:var(--outline-variant);box-shadow:var(--shadow-sm);background:rgba(255,255,255,0.94)}
-.nav-inner{height:var(--nav-height);display:flex;align-items:center;justify-content:space-between;gap:20px}
-.nav-links{display:flex;align-items:center;gap:0.35rem;color:var(--on-surface-variant);font-size:0.9rem;font-weight:500}
-.nav-links a:not(.button){padding:0.45rem 0.85rem;border-radius:8px;transition:color var(--transition-fast),background var(--transition-fast);position:relative;white-space:nowrap}
-.nav-links a:not(.button):hover{color:var(--primary);background:rgba(30,58,138,0.05)}
-.button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 1.6rem;border-radius:999px;border:1.5px solid transparent;background:linear-gradient(135deg,#1e3a8a 0%,#1e40af 100%);color:#fff;font-weight:600;font-size:0.85rem;letter-spacing:0.02em;transition:transform var(--transition-fast),box-shadow var(--transition-fast),background var(--transition-fast);cursor:pointer;box-shadow:var(--shadow-primary);white-space:nowrap;font-family:'Plus Jakarta Sans',sans-serif}
-.button:hover{transform:translateY(-2px);box-shadow:var(--shadow-primary-lg);background:linear-gradient(135deg,#1e40af 0%,#1e3a8a 100%)}
-.button:active{transform:translateY(0) scale(0.98)}
-.button.secondary{background:rgba(255,255,255,0.9);color:var(--primary);border:1.5px solid var(--outline-variant);box-shadow:var(--shadow-xs);font-weight:600;letter-spacing:0;font-size:0.85rem}
-.button.secondary:hover{border-color:var(--primary);background:rgba(30,58,138,0.03);box-shadow:var(--shadow-md);transform:translateY(-2px)}
-.mobile-toggle{display:none;place-items:center;width:42px;height:42px;border-radius:999px;border:1.5px solid var(--outline-variant);background:rgba(255,255,255,0.9);color:var(--on-surface);cursor:pointer;transition:background var(--transition-fast),transform var(--transition-fast);flex-shrink:0}
-.mobile-toggle:hover{background:var(--surface-2)}
-.mobile-panel{display:none;padding:16px 24px 24px;border-top:1px solid var(--outline-variant);background:rgba(255,255,255,0.97);backdrop-filter:blur(16px)}
-.mobile-panel.open{display:grid;gap:6px;animation:slideDown 320ms cubic-bezier(0.22,1,0.36,1) forwards}
-@keyframes slideDown{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}
-.mobile-panel a{padding:0.7rem 1rem;border-radius:var(--radius-xs);transition:background var(--transition-fast),color var(--transition-fast);color:var(--on-surface-variant);font-weight:500;font-size:0.95rem}
-.mobile-panel a:hover{background:rgba(30,58,138,0.05);color:var(--primary)}
-.mobile-panel .button{width:100%;margin-top:6px;justify-content:center}
-
-.hero{position:relative;min-height:780px;display:grid;align-items:center;padding:9rem 0 6rem;text-align:left;overflow:hidden;background:linear-gradient(160deg,#f0f4ff 0%,#ffffff 40%,#fffbf5 100%);isolation:isolate}
-.hero::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(105deg,rgba(255,255,255,0.96) 0%,rgba(255,255,255,0.88) 42%,rgba(255,255,255,0.45) 68%,rgba(255,255,255,0.12) 100%),url("https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1800&q=80") center/cover;pointer-events:none}
-.hero::after{content:"";position:absolute;inset:0;z-index:0;background:radial-gradient(circle at 18% 28%,rgba(30,58,138,0.07),transparent 32rem),radial-gradient(circle at 82% 18%,rgba(245,158,11,0.06),transparent 26rem);pointer-events:none}
-.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr 0.95fr;gap:4rem;align-items:center}
-.hero-content{max-width:640px;padding:clamp(2rem,4vw,3rem);border:1px solid rgba(30,58,138,0.08);border-radius:var(--radius);background:rgba(255,255,255,0.82);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:var(--shadow-xl),0 0 0 1px rgba(255,255,255,0.5) inset;animation:fadeInUp 900ms cubic-bezier(0.22,1,0.36,1) forwards;opacity:0;transform:translateY(28px)}
-@keyframes fadeInUp{to{opacity:1;transform:translateY(0)}}
-.hero-visual{position:relative;display:grid;place-items:center;animation:fadeInUp 900ms 200ms cubic-bezier(0.22,1,0.36,1) forwards;opacity:0;transform:translateY(28px)}
-
-.eyebrow,.section-kicker{margin:0 0 0.85rem;color:var(--primary);font-family:'Plus Jakarta Sans',sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase}
-h1,h2,h3,h4{font-family:'Plus Jakarta Sans',sans-serif;margin:0;letter-spacing:-0.02em}
-h1{color:var(--on-surface);font-size:clamp(2.4rem,5.5vw,3.8rem);line-height:1.06;font-weight:800}
-h1 span{background:linear-gradient(135deg,#1e3a8a 0%,#2563eb 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-.lead{max-width:560px;margin:1.5rem 0 2.2rem;color:var(--on-surface-variant);font-size:clamp(0.95rem,1.4vw,1.08rem);line-height:1.7;font-weight:450}
-.hero-actions,.center-actions{display:flex;justify-content:flex-start;align-items:center;flex-wrap:wrap;gap:0.85rem}
-.center-actions{justify-content:center}
-.hero-note{display:flex;justify-content:flex-start;gap:0.75rem;flex-wrap:wrap;margin-top:1.75rem;color:var(--on-surface-muted);font-size:0.85rem;font-weight:450}
-.hero-note span.sep{color:var(--outline)}
-
-.trust-bar{position:relative;z-index:10;margin-top:-3rem;padding:0 0 var(--section-sm)}
-.trust-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem}
-.trust-card{padding:1.8rem 1.5rem;border-radius:var(--radius);background:#fff;border:1px solid var(--outline-variant);box-shadow:var(--shadow-md);text-align:center;transition:transform var(--transition-base),box-shadow var(--transition-base)}
-.trust-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
-.trust-card .stat{font-family:'Plus Jakarta Sans',sans-serif;font-size:2rem;font-weight:800;color:var(--primary);line-height:1;margin-bottom:0.5rem}
-.trust-card .stat-label{font-size:0.85rem;color:var(--on-surface-variant);font-weight:500}
-
-section{position:relative;padding:var(--section) 0;scroll-margin-top:100px}
-.light-section{background:var(--surface-1);color:var(--on-surface)}
-.light-section .section-kicker{color:var(--primary)}
-.section-head{max-width:800px;margin:0 auto 3.5rem;text-align:center}
-.section-title{color:var(--on-surface);font-size:clamp(1.9rem,4.5vw,2.8rem);line-height:1.12;font-weight:800}
-.section-copy{max-width:680px;margin:1rem auto 0;color:var(--on-surface-variant);font-size:1rem;line-height:1.7;font-weight:450}
-
-.grid{display:grid;gap:1.25rem}
-.steps{grid-template-columns:repeat(4,1fr)}
-.solutions{grid-template-columns:repeat(3,1fr)}
-.mini-grid{grid-template-columns:repeat(3,1fr)}
-.commit-grid{grid-template-columns:repeat(2,1fr)}
-
-.card{border:1px solid rgba(30,58,138,0.07);background:rgba(255,255,255,0.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:var(--shadow-md),0 0 0 1px rgba(255,255,255,0.5) inset;transition:transform var(--transition-base),box-shadow var(--transition-base),border-color var(--transition-base);border-radius:var(--radius)}
-.card:hover{transform:translateY(-5px);border-color:rgba(30,58,138,0.16);box-shadow:var(--shadow-lg),0 0 0 1px rgba(255,255,255,0.5) inset}
-.step-card{min-height:260px;position:relative;overflow:hidden;padding:2rem}
-.number{position:absolute;right:1rem;top:-0.4rem;color:rgba(30,58,138,0.06);font-family:'Plus Jakarta Sans',sans-serif;font-size:5rem;font-weight:800;line-height:1;transition:color 400ms ease;pointer-events:none}
-.card:hover .number{color:rgba(30,58,138,0.13)}
-.card h3,.card h4{color:var(--on-surface);font-size:1.15rem;line-height:1.25;font-weight:700;margin-bottom:0.85rem}
-.card p{margin:0;color:var(--on-surface-variant);line-height:1.65;font-size:0.93rem}
-.icon-box{display:inline-grid;place-items:center;width:48px;height:48px;margin-bottom:1.25rem;border:1px solid rgba(30,58,138,0.1);border-radius:999px;background:rgba(30,58,138,0.04);color:var(--primary);transition:transform var(--transition-base),background var(--transition-base)}
-.card:hover .icon-box{transform:scale(1.08) rotate(-3deg);background:rgba(30,58,138,0.08)}
-.material-symbols-outlined{font-size:1.1rem;line-height:1.4;color:var(--primary);flex-shrink:0}
-
-.solution-card{display:flex;flex-direction:column;min-height:100%;padding:2.2rem}
-.solution-card ul{display:grid;gap:0.6rem;margin:1.1rem 0 1.5rem;padding:0;list-style:none;color:var(--on-surface-variant)}
-.solution-card li{display:flex;gap:0.5rem;align-items:flex-start;font-size:0.9rem}
-.text-link{display:inline-flex;align-items:center;gap:0.4rem;margin-top:auto;color:var(--primary);font-family:'Plus Jakarta Sans',sans-serif;font-size:0.75rem;font-weight:700;letter-spacing:0.07em;text-transform:uppercase;transition:gap var(--transition-fast),color var(--transition-fast);position:relative;padding-bottom:2px}
-.text-link::after{content:"";position:absolute;bottom:0;left:0;width:0;height:1.5px;background:var(--primary);transition:width var(--transition-base);border-radius:2px}
-.text-link:hover{gap:0.6rem}
-.text-link:hover::after{width:100%}
-
-.contrast-band{padding:var(--section) 0;background:linear-gradient(150deg,#1e3a8a 0%,#172554 100%);border-top:1px solid rgba(255,255,255,0.08);border-bottom:1px solid rgba(255,255,255,0.08);position:relative;overflow:hidden;isolation:isolate}
-.contrast-band::before{content:"";position:absolute;inset:0;z-index:0;background:url("https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1800&q=80") center/cover;opacity:0.06;mix-blend-mode:luminosity}
-.contrast-band .section-kicker{color:rgba(255,255,255,0.7)}
-.contrast-band .section-title{color:#ffffff}
-.contrast-band .section-copy{color:rgba(255,255,255,0.85)}
-.pathway{display:grid;grid-template-columns:0.85fr 1.15fr;gap:3.5rem;align-items:center;position:relative;z-index:1}
-.pathway .section-head{margin:0;text-align:left}
-.pathway-flow{display:grid;gap:0.85rem}
-.flow-card{display:grid;grid-template-columns:50px 1fr;gap:1rem;align-items:start;border-radius:var(--radius);padding:1.3rem 1.5rem;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:transform var(--transition-base),background var(--transition-base),border-color var(--transition-base)}
-.flow-card:hover{transform:translateX(6px);background:rgba(255,255,255,0.13);border-color:rgba(255,255,255,0.22)}
-.flow-card span{display:grid;place-items:center;width:50px;height:50px;border:1px solid rgba(255,255,255,0.25);border-radius:999px;background:rgba(255,255,255,0.1);color:#fff;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:0.85rem;flex-shrink:0}
-.flow-card h3{color:#fff;font-size:1.08rem;margin-bottom:0.3rem;font-weight:700}
-.flow-card p{margin:0;color:rgba(255,255,255,0.82);font-size:0.9rem;line-height:1.55}
-
-.split-section{display:grid;grid-template-columns:0.9fr 1.1fr;gap:3.5rem;align-items:center}
-.commit-card{border-left:3px solid var(--primary);padding:1.8rem 2rem;background:var(--surface);border-radius:0 var(--radius-sm) var(--radius-sm) 0;box-shadow:var(--shadow-sm)}
-.commit-card h4{font-size:1.1rem;font-weight:700;margin-bottom:0.5rem;color:var(--on-surface)}
-.commit-card p{font-size:0.9rem;color:var(--on-surface-variant);line-height:1.6}
-
-.contact-card{max-width:880px;margin:0 auto;text-align:center;border-radius:var(--radius);padding:3.5rem;overflow:hidden;background:rgba(255,255,255,0.9);border:1px solid rgba(30,58,138,0.08);box-shadow:var(--shadow-xl)}
-
-.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;text-align:left;margin-top:2rem}
-.form-group{display:flex;flex-direction:column;gap:0.4rem}
-.form-group.full{grid-column:1 / -1}
-.form-group label{font-size:0.8rem;font-weight:600;color:var(--on-surface);letter-spacing:0.02em}
-.form-group input,.form-group select,.form-group textarea{padding:0.85rem 1rem;border:1.5px solid var(--outline-variant);border-radius:var(--radius-xs);background:var(--surface);color:var(--on-surface);font-family:'Inter',sans-serif;font-size:0.95rem;transition:border-color var(--transition-fast),box-shadow var(--transition-fast);outline:none}
-.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(30,58,138,0.08)}
-.form-group input::placeholder{color:var(--on-surface-muted);opacity:0.6}
-.form-group select{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;padding-right:2.5rem}
-
-.footer{border-top:1px solid var(--outline-variant);background:var(--surface-1);padding:4rem 0 2rem}
-.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.5fr;gap:2.5rem;margin-bottom:2.5rem}
-.footer-col h4{font-size:0.8rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--on-surface);margin-bottom:1.2rem}
-.footer-col a,.footer-col p{display:block;color:var(--on-surface-variant);font-size:0.9rem;margin-bottom:0.6rem;transition:color var(--transition-fast)}
-.footer-col a:hover{color:var(--primary)}
-.footer-bottom{border-top:1px solid var(--outline-variant);padding-top:2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
-.footer-bottom p{font-size:0.8rem;color:var(--on-surface-muted)}
-
-.whatsapp{position:fixed;right:1.5rem;bottom:1.5rem;z-index:60;display:grid;place-items:center;width:56px;height:56px;border-radius:999px;background:linear-gradient(135deg,#1e3a8a 0%,#172554 100%);box-shadow:var(--shadow-primary-lg);transition:transform var(--transition-base),box-shadow var(--transition-base);animation:floatIn 800ms cubic-bezier(0.22,1,0.36,1) 1.2s both}
-@keyframes floatIn{from{opacity:0;transform:translateY(18px) scale(0.85)}to{opacity:1;transform:translateY(0) scale(1)}}
-.whatsapp:hover{transform:scale(1.08) rotate(-4deg);box-shadow:0 14px 44px rgba(30,58,138,0.4)}
-.whatsapp svg{width:26px;height:26px;fill:white}
-
-.glow-divider{width:min(var(--max),calc(100% - 48px));height:1px;margin:0 auto;background:linear-gradient(90deg,transparent,rgba(30,58,138,0.12),transparent)}
-
-.form-success{display:none;padding:3rem;text-align:center;background:linear-gradient(135deg,#1e3a8a 0%,#2563eb 100%);color:white;border-radius:var(--radius);box-shadow:var(--shadow-xl)}
-.form-success.visible{display:block;animation:fadeInUp 500ms ease forwards}
-.form-success h3{font-size:1.8rem;margin-bottom:0.5rem}
-.form-success p{opacity:0.9;font-size:1rem}
-
-.reveal{opacity:0;transform:translateY(28px);transition:opacity 750ms cubic-bezier(0.22,1,0.36,1),transform 750ms cubic-bezier(0.22,1,0.36,1)}
-.reveal.in-view{opacity:1;transform:translateY(0)}
-.slide-in-left{opacity:0;transform:translateX(-36px);transition:opacity 800ms cubic-bezier(0.22,1,0.36,1),transform 800ms cubic-bezier(0.22,1,0.36,1)}
-.slide-in-left.in-view{opacity:1;transform:translateX(0)}
-
-@media(prefers-reduced-motion:no-preference){
-.flow-card:nth-child(1){transition-delay:0ms}
-.flow-card:nth-child(2){transition-delay:90ms}
-.flow-card:nth-child(3){transition-delay:180ms}
-.flow-card:nth-child(4){transition-delay:270ms}
-.flow-card:nth-child(5){transition-delay:360ms}
-.steps .card:nth-child(1){transition-delay:0ms}
-.steps .card:nth-child(2){transition-delay:80ms}
-.steps .card:nth-child(3){transition-delay:160ms}
-.steps .card:nth-child(4){transition-delay:240ms}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  font-size:16px;
+  line-height:1.65;
+  color:var(--ink);
+  background:var(--paper);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
 }
-@media(max-width:1120px){
-.nav-links a:not(.button){display:none}
-.solutions{grid-template-columns:repeat(2,1fr)}
-.steps,.mini-grid,.trust-inner{grid-template-columns:repeat(2,1fr)}
-.pathway,.split-section{grid-template-columns:1fr;gap:2.5rem}
-.hero-grid{grid-template-columns:1fr;gap:2rem}
-.footer-top{grid-template-columns:repeat(2,1fr)}
+body::after{
+  content:"";
+  position:fixed;inset:0;z-index:10000;pointer-events:none;opacity:.032;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+h1,h2,h3,h4{font-family:'Instrument Serif',Georgia,'Times New Roman',serif;font-weight:400;margin:0;letter-spacing:-.012em;line-height:1.04;color:var(--ink)}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block;height:auto}
+em{font-style:italic;color:var(--accent)}
+.wrap{width:min(var(--max),100% - (var(--pad) * 2));margin-inline:auto}
+
+/* ---------- MASTHEAD ---------- */
+.masthead{
+  position:fixed;top:0;left:0;right:0;z-index:80;
+  background:rgba(246,244,238,.9);
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--rule);
+  transition:border-color .35s var(--ease),background .35s var(--ease);
+}
+.masthead.scrolled{border-bottom-color:var(--ink);background:rgba(246,244,238,.97)}
+.masthead-inner{height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.brand{display:flex;align-items:center;gap:.7rem;flex-shrink:0}
+.brand-mark{width:26px;height:26px;flex:0 0 26px}
+.brand-text{display:flex;flex-direction:column;line-height:1}
+.brand-name{font-family:'Instrument Serif',serif;font-size:1.28rem;letter-spacing:-.01em}
+.brand-sub{font-size:.55rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:.24rem}
+.nav-links{display:flex;align-items:center;gap:2rem;margin-left:auto}
+.nav-links a{
+  font-size:.68rem;font-weight:500;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--muted);padding:.35rem 0;position:relative;transition:color .25s var(--ease);
+}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--ink);transition:width .4s var(--ease)}
+.nav-links a:hover{color:var(--ink)}
+.nav-links a:hover::after{width:100%}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  padding:.95rem 1.75rem;background:var(--ink);color:var(--paper);
+  font-family:'Inter',sans-serif;font-size:.7rem;font-weight:600;
+  letter-spacing:.15em;text-transform:uppercase;
+  border:1px solid var(--ink);border-radius:0;cursor:pointer;
+  transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease),transform .3s var(--ease);
+}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:#fff;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn.small{padding:.72rem 1.2rem;font-size:.64rem}
+.menu-toggle{
+  display:none;flex-direction:column;justify-content:center;gap:5px;
+  width:42px;height:42px;padding:0 11px;background:transparent;
+  border:1px solid var(--rule);cursor:pointer;flex-shrink:0;
+  transition:border-color .25s var(--ease);
+}
+.menu-toggle:hover{border-color:var(--ink)}
+.menu-toggle .bar{display:block;height:1px;width:100%;background:var(--ink);transition:transform .3s var(--ease),opacity .2s}
+.menu-toggle.open .bar:first-child{transform:translateY(3px) rotate(45deg)}
+.menu-toggle.open .bar:last-child{transform:translateY(-3px) rotate(-45deg)}
+.mobile-panel{
+  display:none;background:var(--paper);border-top:1px solid var(--rule);
+  padding:.25rem var(--pad) 1.6rem;
+}
+.mobile-panel.open{display:block;animation:slideDown .32s var(--ease)}
+@keyframes slideDown{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+.mobile-panel a{
+  display:block;padding:.95rem 0;border-bottom:1px solid var(--rule);
+  font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:var(--ink-soft);
+}
+.mobile-panel .btn{width:100%;margin-top:1.3rem;border-bottom:none}
+
+/* ---------- HERO ---------- */
+.hero{padding:calc(var(--nav-h) + clamp(2.5rem,6vw,5rem)) 0 clamp(2rem,5vw,3.5rem)}
+.hero-meta{
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  border-top:1px solid var(--ink);padding-top:.75rem;
+  font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);
+  margin-bottom:clamp(2rem,5vw,3.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(2rem,5vw,4.5rem);align-items:end}
+.kicker{font-size:.64rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin:0 0 1.1rem}
+.hero h1{font-size:clamp(2.8rem,7vw,5.2rem);line-height:.98;margin:0 0 clamp(1.2rem,2.5vw,1.8rem)}
+.deck{font-size:clamp(1rem,1.15vw,1.12rem);line-height:1.72;color:var(--muted);max-width:46ch;margin:0 0 clamp(2rem,4vw,2.6rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.hero-figure{margin:0}
+.hero-figure img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:saturate(.88) contrast(1.03)}
+figcaption{
+  display:flex;justify-content:space-between;gap:1rem;
+  border-top:1px solid var(--rule);margin-top:.85rem;padding-top:.7rem;
+  font-size:.66rem;letter-spacing:.03em;color:var(--muted);
+}
+figcaption em{font-family:'Instrument Serif',serif;font-size:.9rem;font-style:italic;color:var(--ink-soft)}
+
+/* ---------- STATS ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);
+  margin-top:clamp(2.5rem,5vw,4rem);
+}
+.stat{padding:clamp(1.5rem,2.5vw,2.2rem) 1.4rem;border-right:1px solid var(--rule)}
+.stat:first-child{padding-left:0}
+.stat:last-child{border-right:none}
+.stat b{display:block;font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(2.2rem,3.8vw,3.1rem);line-height:1;margin-bottom:.55rem}
+.stat span{font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- SECTIONS ---------- */
+section{padding:clamp(4rem,8vw,7rem) 0;scroll-margin-top:92px}
+.sec-head{
+  display:grid;grid-template-columns:100px 1fr;gap:clamp(1rem,3vw,2.5rem);
+  border-top:1px solid var(--ink);padding-top:1.4rem;
+  margin-bottom:clamp(2.5rem,5vw,4rem);
+}
+.sec-num{font-family:'Instrument Serif',serif;font-size:1.5rem;color:var(--accent);line-height:1.1}
+.sec-head h2{font-size:clamp(2rem,4.2vw,3.3rem);line-height:1.05;margin:.5rem 0 1rem}
+.sec-head p{max-width:60ch;color:var(--muted);font-size:1rem;line-height:1.7}
+
+/* ---------- PILLARS ---------- */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.5rem,3vw,2.8rem)}
+.pillar{border-top:1px solid var(--rule);padding-top:1.4rem}
+.pillar .p-num{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.pillar h3{font-size:clamp(1.4rem,2.1vw,1.8rem);margin:.75rem 0 .9rem;line-height:1.1}
+.pillar p{color:var(--muted);font-size:.93rem;line-height:1.7;margin-bottom:1.3rem}
+.pillar ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.pillar li{position:relative;padding-left:1.1rem;font-size:.82rem;color:var(--ink-soft)}
+.pillar li::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:1px;background:var(--accent)}
+
+/* ---------- MODELS ---------- */
+.models{border-bottom:1px solid var(--rule)}
+.model{
+  display:grid;grid-template-columns:56px 1fr 170px;
+  gap:clamp(1rem,2.5vw,2rem);
+  padding:1.75rem 0;border-top:1px solid var(--rule);align-items:start;
+}
+.m-num{font-family:'Instrument Serif',serif;font-size:1.35rem;color:var(--accent);line-height:1}
+.m-body h3{font-size:clamp(1.25rem,1.9vw,1.55rem);margin-bottom:.5rem;transition:color .3s var(--ease)}
+.m-body p{color:var(--muted);font-size:.92rem;line-height:1.68;max-width:64ch}
+.m-tag{font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);text-align:right;padding-top:.4rem;transition:color .3s var(--ease)}
+.model:hover .m-body h3{color:var(--accent)}
+.model:hover .m-tag{color:var(--accent)}
+
+/* ---------- EPC ---------- */
+.epc-grid{
+  display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,5vw,5rem);
+  border-top:1px solid var(--ink);padding-top:1.4rem;
+}
+.epc-intro h2{font-size:clamp(2rem,4vw,3.1rem);line-height:1.05;margin:.6rem 0 1.2rem}
+.epc-intro p{color:var(--muted);max-width:42ch;line-height:1.72}
+.epc-note{
+  display:inline-block;margin-top:1.8rem;padding:.55rem .9rem;
+  border:1px solid var(--rule);font-size:.6rem;letter-spacing:.15em;
+  text-transform:uppercase;color:var(--muted);
+}
+.scope{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.scope li{
+  display:grid;grid-template-columns:56px 1fr;gap:1.2rem;
+  padding:1.35rem 0;border-bottom:1px solid var(--rule);align-items:start;
+}
+.scope .s-num{font-size:.62rem;letter-spacing:.14em;color:var(--accent);font-weight:600;padding-top:.42rem}
+.scope h4{font-family:'Instrument Serif',serif;font-size:1.22rem;font-weight:400;margin:0 0 .3rem;line-height:1.2}
+.scope p{font-size:.85rem;color:var(--muted);line-height:1.62}
+
+/* ---------- IPP BAND ---------- */
+.ipp{background:var(--green);color:#EFEBDF;padding:clamp(4.5rem,9vw,7.5rem) 0}
+.ipp .kicker{color:#C98A5E}
+.ipp-quote{
+  font-family:'Instrument Serif',serif;
+  font-size:clamp(1.9rem,4.4vw,3.5rem);line-height:1.1;
+  color:#F6F4EE;max-width:26ch;margin:0 0 clamp(2.5rem,5vw,3.8rem);
+}
+.ipp-quote em{color:#E0A96D}
+.ipp-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3.5rem);margin-bottom:clamp(2.5rem,5vw,3.8rem)}
+.ipp-grid p{color:rgba(246,244,238,.72);font-size:.98rem;line-height:1.75;max-width:50ch}
+.ipp-stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(246,244,238,.2)}
+.ipp-stat{padding:1.5rem 1.4rem 0 0;border-right:1px solid rgba(246,244,238,.16)}
+.ipp-stat:last-child{border-right:none}
+.ipp-stat:not(:first-child){padding-left:1.4rem}
+.ipp-stat b{display:block;font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(1.9rem,3.2vw,2.7rem);line-height:1;color:#F6F4EE;margin-bottom:.5rem}
+.ipp-stat span{font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(246,244,238,.6)}
+.ipp-note{
+  margin-top:1.8rem;font-size:.62rem;letter-spacing:.16em;
+  text-transform:uppercase;color:rgba(246,244,238,.6);
+}
+
+/* ---------- STEPS ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(1.2rem,2.5vw,2.2rem)}
+.step{border-top:1px solid var(--rule);padding-top:1.3rem}
+.step .s-num{display:block;font-family:'Instrument Serif',serif;font-size:2rem;color:var(--accent);line-height:1;margin-bottom:.8rem}
+.step h3{font-size:1.25rem;margin-bottom:.55rem;line-height:1.15}
+.step p{font-size:.86rem;color:var(--muted);line-height:1.68}
+
+/* ---------- CONTACT ---------- */
+.contact-grid{
+  display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,5vw,4.5rem);
+  border-top:1px solid var(--ink);padding-top:1.4rem;
+}
+.contact-intro h2{font-size:clamp(2rem,4vw,3rem);line-height:1.05;margin:.6rem 0 1.2rem}
+.contact-intro > p{color:var(--muted);max-width:40ch;line-height:1.72;margin-bottom:2rem}
+.contact-detail{border-top:1px solid var(--rule);padding-top:1.1rem;margin-bottom:1.1rem}
+.contact-detail span{display:block;font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:.3rem}
+.contact-detail a{font-family:'Instrument Serif',serif;font-size:1.25rem;transition:color .25s var(--ease)}
+.contact-detail a:hover{color:var(--accent)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem 2rem}
+.field{display:flex;flex-direction:column;gap:.45rem}
+.field.full{grid-column:1 / -1}
+.field label{font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.field input,.field select,.field textarea{
+  font-family:'Inter',sans-serif;font-size:.95rem;color:var(--ink);
+  background:transparent;border:none;border-bottom:1px solid var(--rule);
+  border-radius:0;padding:.6rem 0;outline:none;
+  transition:border-color .25s var(--ease);
+}
+.field input:focus,.field select:focus,.field textarea:focus{border-bottom-color:var(--ink)}
+.field input::placeholder,.field textarea::placeholder{color:var(--muted);opacity:.55}
+.field select{
+  appearance:none;cursor:pointer;padding-right:1.6rem;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236E6A5F' stroke-width='1.4' fill='none'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 0 center;
+}
+.field textarea{resize:vertical;min-height:96px;line-height:1.65}
+.form-actions{grid-column:1 / -1;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;margin-top:.5rem}
+.form-fineprint{font-size:.72rem;color:var(--muted);line-height:1.6;max-width:36ch}
+.form-success{display:none;border:1px solid var(--rule);background:var(--paper-2);padding:clamp(2rem,5vw,3.5rem);text-align:center}
+.form-success.visible{display:block;animation:fadeUp .5s var(--ease)}
+.form-success h3{font-size:1.9rem;margin-bottom:.7rem}
+.form-success p{color:var(--muted);font-size:.95rem;max-width:44ch;margin-inline:auto}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+
+/* ---------- FOOTER ---------- */
+.footer{border-top:1px solid var(--ink);padding:clamp(3rem,6vw,4.5rem) 0 2rem}
+.footer-top{
+  display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2.5rem;
+  padding-bottom:2.5rem;border-bottom:1px solid var(--rule);
+}
+.footer h4{
+  font-family:'Inter',sans-serif;font-size:.6rem;font-weight:600;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:1.1rem;
+}
+.footer a,.footer p{display:block;font-size:.86rem;color:var(--ink-soft);margin-bottom:.55rem;transition:color .25s var(--ease)}
+.footer a:hover{color:var(--accent)}
+.footer-brand p{font-size:.85rem;color:var(--muted);line-height:1.7;max-width:36ch;margin-top:1rem}
+.footer-bottom{
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
+  padding-top:1.6rem;font-size:.66rem;letter-spacing:.06em;color:var(--muted);
+}
+
+/* ---------- WHATSAPP ---------- */
+.wa{
+  position:fixed;right:clamp(1rem,2vw,1.8rem);bottom:clamp(1rem,2vw,1.8rem);
+  z-index:70;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;
+  background:var(--ink);color:var(--paper);border:1px solid var(--ink);
+  box-shadow:0 8px 30px rgba(20,20,15,.22);
+  transition:transform .3s var(--ease),background .3s var(--ease),border-color .3s var(--ease);
+}
+.wa:hover{transform:translateY(-3px);background:var(--accent);border-color:var(--accent)}
+.wa svg{width:24px;height:24px;fill:currentColor}
+
+/* ---------- REVEAL ---------- */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:1000px){
+  .nav-links{display:none}
+  .menu-toggle{display:flex}
+}
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:2.5rem}
+  .hero-figure img{aspect-ratio:16/10}
+  .epc-grid,.contact-grid{grid-template-columns:1fr;gap:2.5rem}
+  .pillars{grid-template-columns:1fr;gap:2rem}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .ipp-grid{grid-template-columns:1fr;gap:1.5rem}
+  .footer-top{grid-template-columns:1fr 1fr}
 }
 @media(max-width:860px){
-:root{--section:5rem;--section-sm:3.5rem;--nav-height:68px}
-.wrap{width:min(100% - 32px,var(--max))}
-.nav-inner{height:var(--nav-height);gap:10px}
-.wordmark{font-size:0.9rem}
-.logo-mark{width:30px;height:30px}
-.nav-links{display:none}
-.mobile-toggle{display:grid}
-.hero{min-height:auto;padding-top:7rem;padding-bottom:4.5rem;text-align:center}
-.hero::before{background:linear-gradient(180deg,rgba(255,255,255,0.88),rgba(255,255,255,0.94)),url("https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1800&q=80") center/cover}
-.hero-content{margin:0 auto;width:100%;padding:clamp(1.5rem,5vw,2.5rem)}
-.hero-actions{justify-content:center}
-.hero-note{justify-content:center}
-.steps,.solutions,.mini-grid,.commit-grid{grid-template-columns:1fr}
-.pathway{gap:2rem}
-.contact-card{padding:2rem}
-.form-grid{grid-template-columns:1fr}
-.footer-top{grid-template-columns:1fr;gap:1.5rem}
-.footer-bottom{flex-direction:column;text-align:center}
+  :root{--nav-h:66px}
+  .sec-head{grid-template-columns:1fr;gap:.6rem}
+  .sec-num{font-size:1.2rem}
+  .model{grid-template-columns:44px 1fr}
+  .m-tag{grid-column:2;text-align:left;padding-top:.7rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2n){border-right:none}
+  .stat:nth-child(n+3){border-top:1px solid var(--rule)}
+  .stat:nth-child(3){padding-left:0}
 }
-@media(max-width:560px){
-h1{font-size:clamp(2rem,9vw,2.6rem);line-height:1.08}
-.wrap{width:min(100% - 22px,var(--max))}
-.nav-inner{height:62px}
-.wordmark{font-size:0.8rem;letter-spacing:0}
-.logo-mark{width:26px;height:26px}
-.mobile-toggle{width:38px;height:38px;flex:0 0 38px}
-.hero{padding-top:6rem}
-.hero-content{padding:1.2rem}
-.eyebrow{font-size:0.62rem}
-.lead{margin:1rem 0 1.5rem;font-size:0.9rem}
-.hero-actions{align-items:stretch;flex-direction:column}
-.hero-actions .button{width:100%;justify-content:center}
-.hero-note{display:grid;justify-content:center;gap:0.35rem;text-align:center}
-.hero-note span.sep{display:none}
-.card{padding:1.4rem}
-.section-title{font-size:clamp(1.6rem,7vw,2.2rem)}
-.flow-card{grid-template-columns:1fr;text-align:center}
-.flow-card span{margin:0 auto}
-.section-kicker{font-size:0.65rem}
-.trust-card{padding:1.4rem 1rem}
-.trust-card .stat{font-size:1.6rem}
-.contact-card{padding:1.5rem}
-.footer{padding:2.5rem 0 1.5rem}
-.whatsapp{width:48px;height:48px;right:1rem}
-.whatsapp svg{width:22px;height:22px}
+@media(max-width:620px){
+  .hero{padding-top:calc(var(--nav-h) + 2.5rem)}
+  .hero h1{font-size:clamp(2.4rem,10vw,3.2rem)}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .hero-actions .btn{width:100%}
+  .steps{grid-template-columns:1fr}
+  .ipp-stats{grid-template-columns:1fr}
+  .ipp-stat{border-right:none;border-top:1px solid rgba(246,244,238,.16);padding:1.2rem 0}
+  .ipp-stat:first-child{border-top:none;padding-top:1.5rem}
+  .ipp-stat:not(:first-child){padding-left:0}
+  .form-grid{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr;gap:2rem}
+  .nav-cta{display:none}
+  .btn{padding:.9rem 1.4rem;font-size:.66rem}
+  .brand-sub{display:none}
+}
+@media(max-width:400px){
+  .stats{grid-template-columns:1fr}
+  .stat{border-right:none;border-top:1px solid var(--rule);padding-left:0}
+  .stat:first-child{border-top:none}
 }
 @media(prefers-reduced-motion:reduce){
-*,*::before,*::after{animation-duration:0.001ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:0.001ms!important}
-.reveal,.slide-in-left,.hero-content{opacity:1;transform:none}
+  *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
 }
 </style>
-<base target="_blank">
 </head>
 <body>
 
-<nav class="nav" aria-label="Main navigation">
-<div class="wrap nav-inner">
-<a class="logo-lockup" href="#top" aria-label="Solar Connector home">
-<svg class="logo-mark" viewBox="0 0 100 100" fill="none" aria-hidden="true">
-<defs><linearGradient id="logoGrad" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#172554"/><stop offset="52%" stop-color="#1e3a8a"/><stop offset="100%" stop-color="#3b82f6"/></linearGradient></defs>
-<path d="M28 74 L50 26 L72 74" stroke="url(#logoGrad)" stroke-width="5" fill="none" stroke-linejoin="round"/>
-</svg>
-<div class="wordmark">Solar Connector<span>Connecting EPCs to Funding</span></div>
-</a>
-<div class="nav-links">
-<a href="#funding">Funding Models</a>
-<a href="#process">Our Process</a>
-<a href="#partners">Partners</a>
-<a href="#about">About</a>
-<a class="button" href="#contact">Fund Your Project</a>
-</div>
-<button class="mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
-<span class="material-symbols-outlined" style="font-size:1.4rem;">menu</span>
-</button>
-</div>
-<div id="mobile-menu" class="mobile-panel">
-<a href="#funding">Funding Models</a>
-<a href="#process">Our Process</a>
-<a href="#partners">Partners</a>
-<a href="#about">About</a>
-<a class="button" href="#contact">Fund Your Project</a>
-</div>
-</nav>
-
-<main id="top">
-<header class="hero">
-<div class="wrap hero-grid">
-<div class="hero-content">
-<p class="eyebrow">Bespoke Capital for C&I Solar</p>
-<h1 class="slide-in-left">Connecting EPCs to <span>Bespoke Funding</span> for Commercial & Industrial Solar</h1>
-<p class="lead">We bridge the gap between proven EPCs and institutional capital. From Power Purchase Agreements to structured asset finance, we tailor funding solutions that de-risk projects and accelerate deployment across South Africa and beyond.</p>
-<div class="hero-actions">
-<a class="button" href="#contact">Fund Your Project</a>
-<a class="button secondary" href="#funding">Explore Funding Models</a>
-</div>
-<div class="hero-note">
-<span>PPA Structuring</span>
-<span class="sep">&bull;</span>
-<span>Asset Finance</span>
-<span class="sep">&bull;</span>
-<span>EPC Compliance</span>
-</div>
-</div>
-<div class="hero-visual" aria-hidden="true" style="position:relative;z-index:2;">
-<div style="position:relative;width:100%;max-width:480px;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-xl);border:1px solid var(--outline-variant);margin-left:auto;">
-<img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80" alt="Commercial solar installation" style="width:100%;height:360px;object-fit:cover;display:block;">
-<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,22,40,0.05) 0%,rgba(10,22,40,0.25) 100%);"></div>
-<div style="position:absolute;bottom:20px;left:20px;right:20px;">
-<div style="background:rgba(255,255,255,0.92);backdrop-filter:blur(12px);padding:16px 20px;border-radius:var(--radius-sm);border:1px solid rgba(30,58,138,0.08);">
-<div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:0.9rem;color:var(--primary);margin-bottom:4px;">Project: 2.4 MW C&I Rooftop</div>
-<div style="font-size:0.8rem;color:var(--on-surface-variant);">Funded via structured PPA &mdash; operational in 90 days</div>
-</div>
-</div>
-</div>
-</div>
-</div>
+<header class="masthead" id="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="#top" aria-label="Solar Connector home">
+      <svg class="brand-mark" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+        <rect width="100" height="100" fill="#14140F"/>
+        <path d="M28 74 L50 26 L72 74" stroke="#F6F4EE" stroke-width="6" fill="none" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Solar Connector</span>
+        <span class="brand-sub">Zero-Capex · Turnkey EPC · IPP Access</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#models">Funding Models</a>
+      <a href="#epc">EPC Network</a>
+      <a href="#ipp">IPP Access</a>
+      <a href="#process">Process</a>
+    </nav>
+    <a class="btn small nav-cta" href="#contact">Submit a Project</a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+  </div>
+  <div id="mobile-menu" class="mobile-panel">
+    <a href="#models">Funding Models</a>
+    <a href="#epc">EPC Network</a>
+    <a href="#ipp">IPP Access</a>
+    <a href="#process">Process</a>
+    <a class="btn" href="#contact">Submit a Project</a>
+  </div>
 </header>
 
-<div class="trust-bar">
-<div class="wrap trust-inner reveal">
-<div class="trust-card">
-<div class="stat">R2B+</div>
-<div class="stat-label">Funding Pipeline</div>
-</div>
-<div class="trust-card">
-<div class="stat">50+</div>
-<div class="stat-label">EPC Partners</div>
-</div>
-<div class="trust-card">
-<div class="stat">90 Days</div>
-<div class="stat-label">Avg. Deployment</div>
-</div>
-<div class="trust-card">
-<div class="stat">25yr</div>
-<div class="stat-label">Warranty Backing</div>
-</div>
-</div>
-</div>
+<main id="top">
 
-<section class="light-section" id="process">
-<div class="wrap">
-<div class="section-head reveal">
-<p class="section-kicker">How We Work</p>
-<h2 class="section-title">From EPC Briefing to Funded Project</h2>
-<p class="section-copy">A streamlined, transparent process designed to move qualified commercial and industrial solar projects from concept to capital deployment with institutional rigour.</p>
-</div>
-<div class="grid steps">
-<article class="card step-card reveal">
-<div class="number">1</div>
-<span class="icon-box"><span class="material-symbols-outlined">assignment</span></span>
-<h3>Project Assessment</h3>
-<p>We review your EPC proposal, site data, and offtake agreements. Our team validates technical feasibility and commercial viability against funding criteria.</p>
-</article>
-<article class="card step-card reveal">
-<div class="number">2</div>
-<span class="icon-box"><span class="material-symbols-outlined">account_balance</span></span>
-<h3>Funding Structuring</h3>
-<p>We match your project to the optimal capital stack — PPA, asset finance, or blended structures — negotiating terms that protect all stakeholders.</p>
-</article>
-<article class="card step-card reveal">
-<div class="number">3</div>
-<span class="icon-box"><span class="material-symbols-outlined">verified</span></span>
-<h3>Due Diligence</h3>
-<p>Institutional-grade legal, technical, and financial review. We coordinate EPC compliance, NERSA approvals, and grid connection agreements.</p>
-</article>
-<article class="card step-card reveal">
-<div class="number">4</div>
-<span class="icon-box"><span class="material-symbols-outlined">payments</span></span>
-<h3>Capital Deployment</h3>
-<p>Funds are released in tranches aligned to construction milestones. Your EPC maintains cash flow while the offtaker benefits from immediate savings.</p>
-</article>
-</div>
-</div>
-</section>
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-meta">
+        <span>Issue 01 — C&amp;I Solar Finance</span>
+        <span>Zero Capex · Turnkey EPC · IPP Access</span>
+        <span>South Africa</span>
+      </div>
 
-<section class="contrast-band" id="funding">
-<div class="wrap pathway">
-<div class="section-head reveal">
-<p class="section-kicker">Capital Solutions</p>
-<h2 class="section-title">Funding Models Engineered for C&I Solar</h2>
-<p class="section-copy">Every commercial and industrial project has unique capital requirements. We structure bespoke funding that aligns with your offtake profile, EPC timeline, and risk appetite.</p>
-</div>
-<div class="pathway-flow">
-<article class="flow-card reveal">
-<span>01</span>
-<div>
-<h3>Power Purchase Agreement (PPA)</h3>
-<p>Zero-Capex model for offtakers. We structure long-term electricity contracts where the funder owns the asset and sells power at a discount to grid tariffs. EPCs get paid upfront.</p>
-</div>
-</article>
-<article class="flow-card reveal">
-<span>02</span>
-<div>
-<h3>Asset Finance & Term Lending</h3>
-<p>Traditional asset-backed lending for property owners who wish to own their systems. Competitive rates, flexible tenors up to 15 years, and full EPC milestone-based drawdowns.</p>
-</div>
-</article>
-<article class="flow-card reveal">
-<span>03</span>
-<div>
-<h3>Blended & Structured Capital</h3>
-<p>Complex projects requiring layered capital — senior debt, mezzanine, and equity. Ideal for shopping malls, industrial parks, and multi-site community schemes.</p>
-</div>
-</article>
-<article class="flow-card reveal">
-<span>04</span>
-<div>
-<h3>EPC Working Capital Facilities</h3>
-<p>Short-term liquidity for EPCs to procure panels, inverters, and balance of system components while awaiting milestone payments or grid connection.</p>
-</div>
-</article>
-<article class="flow-card reveal">
-<span>05</span>
-<div>
-<h3>Green Bond & ESG-Linked Finance</h3>
-<p>Access to institutional green capital pools and sustainability-linked pricing. Lower cost of capital for projects with verified carbon reduction metrics.</p>
-</div>
-</article>
-</div>
-</div>
-</section>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Access to zero-capex C&amp;I solar finance</p>
+          <h1>Zero-capex solar,<br>delivered <em>turnkey</em>.</h1>
+          <p class="deck">Solar Connector provides access to zero-capex finance for commercial and industrial solar, a full turnkey EPC network, and specialist IPP funding — structured on performance and access fees across retained programmes.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#contact">Submit a Project</a>
+            <a class="btn ghost" href="#models">See Funding Models</a>
+          </div>
+        </div>
 
-<section id="about">
-<div class="wrap">
-<div class="section-head reveal">
-<p class="section-kicker">Why Solar Connector</p>
-<h2 class="section-title">The EPC Funding Partner</h2>
-<p class="section-copy">We do not install panels. We do not sell inverters. We exist solely to connect proven EPCs with the right capital, structured the right way, so that more commercial and industrial solar gets built.</p>
-</div>
-<div class="split-section">
-<div class="reveal">
-<div style="position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--outline-variant);">
-<img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=80" alt="Solar engineering team" style="width:100%;height:400px;object-fit:cover;">
-<div style="position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(10,22,40,0.6) 100%);"></div>
-<div style="position:absolute;bottom:24px;left:24px;right:24px;">
-<div style="color:rgba(255,255,255,0.9);font-size:0.85rem;font-weight:500;margin-bottom:4px;">In Partnership With</div>
-<div style="color:#fff;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:1.1rem;">Accredited Private Funders</div>
-</div>
-</div>
-</div>
-<div class="commit-grid reveal">
-<div class="commit-card">
-<h4>Deep EPC Understanding</h4>
-<p>We speak the language of construction timelines, grid connection queues, and balance-of-system procurement. Our structuring reflects real-world EPC cash flow cycles.</p>
-</div>
-<div class="commit-card">
-<h4>Institutional-Grade Compliance</h4>
-<p>Every funding package includes full EPC compliance, NERSA registration, municipal approvals, and grid connection agreements as standard.</p>
-</div>
-<div class="commit-card">
-<h4>Offtaker Credit Assessment</h4>
-<p>We conduct independent credit analysis on your offtaker — whether a shopping mall, factory, or body corporate — to ensure bankable revenue streams.</p>
-</div>
-<div class="commit-card">
-<h4>Transparent Fee Structure</h4>
-<p>No hidden costs. Our success fee is disclosed upfront and only payable on capital deployment. EPCs retain full control of their project margins.</p>
-</div>
-</div>
-</div>
-</div>
-</section>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80" alt="Commercial rooftop solar installation">
+          <figcaption>
+            <em>2.4 MWp rooftop array, Gauteng — structured PPA, operational in 90 days.</em>
+            <span>Fig. 01</span>
+          </figcaption>
+        </figure>
+      </div>
 
-<div class="glow-divider"></div>
+      <div class="stats reveal">
+        <div class="stat"><b>R2bn+</b><span>Funding Pipeline</span></div>
+        <div class="stat"><b>50+</b><span>EPC Partners</span></div>
+        <div class="stat"><b>90 days</b><span>Average Deployment</span></div>
+        <div class="stat"><b>25 yrs</b><span>Asset &amp; Warranty Term</span></div>
+      </div>
+    </div>
+  </section>
 
-<section class="light-section" id="partners">
-<div class="wrap">
-<div class="section-head reveal">
-<p class="section-kicker">Ecosystem</p>
-<h2 class="section-title">Our Funding & EPC Network</h2>
-<p class="section-copy">We maintain active partnerships with regulated funders, verified EPCs, and technical consultants to ensure every project has the right expertise and capital behind it.</p>
-</div>
-<div class="grid solutions">
-<article class="card solution-card reveal">
-<span class="icon-box"><span class="material-symbols-outlined">corporate_fare</span></span>
-<h3>Institutional Funders</h3>
-<p>Direct relationships with development finance institutions, private credit funds, and green bond issuers active in the African renewable energy sector.</p>
-<ul>
-<li><span class="material-symbols-outlined">check</span>Accredited private funders</li>
-<li><span class="material-symbols-outlined">check</span>Specialised renewable credit funds</li>
-<li><span class="material-symbols-outlined">check</span>Green bond & ESG capital pools</li>
-</ul>
-</article>
-<article class="card solution-card reveal">
-<span class="icon-box"><span class="material-symbols-outlined">engineering</span></span>
-<h3>Verified EPC Network</h3>
-<p>We work exclusively with EPCs that have demonstrable track records, SAPVIA membership, and proven commissioning history on C&I projects.</p>
-<ul>
-<li><span class="material-symbols-outlined">check</span>SAPVIA-accredited partners</li>
-<li><span class="material-symbols-outlined">check</span>Proven C&I commissioning history</li>
-<li><span class="material-symbols-outlined">check</span>500+ successful installations</li>
-</ul>
-</article>
-<article class="card solution-card reveal">
-<span class="icon-box"><span class="material-symbols-outlined">gavel</span></span>
-<h3>Technical & Legal Partners</h3>
-<p>Independent engineering consultants, insurance underwriters, and energy law specialists who de-risk projects before capital is committed.</p>
-<ul>
-<li><span class="material-symbols-outlined">check</span>Independent technical review</li>
-<li><span class="material-symbols-outlined">check</span>Performance insurance & warranties</li>
-<li><span class="material-symbols-outlined">check</span>Energy-specialist legal counsel</li>
-</ul>
-</article>
-</div>
-</div>
-</section>
+  <!-- ================= 01 — OFFER ================= -->
+  <section id="offer">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">01</span>
+        <div>
+          <p class="kicker">What we provide</p>
+          <h2>Three pillars, one <em>mandate</em>.</h2>
+          <p>We provide access to zero-capex finance for C&amp;I solar, deliver through a full turnkey EPC network, and arrange specialist IPP funding. We work on performance and access fees on retained programmes.</p>
+        </div>
+      </div>
 
-<section id="contact">
-<div class="wrap">
-<article class="card contact-card reveal">
-<p class="section-kicker">Start the Conversation</p>
-<h2 class="section-title">Submit Your Project for Funding Review</h2>
-<p class="section-copy">Tell us about your commercial or industrial solar project. Our team will assess funding eligibility, structure options, and revert within 48 hours with preliminary terms.</p>
+      <div class="pillars">
+        <article class="pillar reveal">
+          <span class="p-num">Pillar 01</span>
+          <h3>Zero-Capex Finance</h3>
+          <p>We provide access to zero-capex finance for C&amp;I solar projects. No capital outlay for the offtaker — the asset is funded and owned by the IPP capital partner, and power is sold at a discount to the prevailing grid tariff.</p>
+          <ul>
+            <li>Access to zero-capex finance</li>
+            <li>Discount to grid tariff</li>
+            <li>Off-balance-sheet structure</li>
+          </ul>
+        </article>
 
-<div id="formSuccess" class="form-success">
-<span class="material-symbols-outlined" style="font-size:3rem;color:white;margin-bottom:1rem;">check_circle</span>
-<h3>Project Submitted</h3>
-<p>Our funding team will review your submission and contact you within 48 hours with preliminary structuring options.</p>
-</div>
+        <article class="pillar reveal">
+          <span class="p-num">Pillar 02</span>
+          <h3>Turnkey EPC Network</h3>
+          <p>A full turnkey EPC network — design, procurement, construction, grid connection, commissioning and O&amp;M — delivered under one contract by EPCs with proven C&amp;I commissioning history.</p>
+          <ul>
+            <li>SAPVIA-accredited EPCs</li>
+            <li>Fixed-price, fixed-programme</li>
+            <li>Performance warranties &amp; O&amp;M</li>
+          </ul>
+        </article>
 
-<form id="projectForm" action="https://formspree.io/f/mrezgkvv" method="POST" class="form-grid">
-<div class="form-group">
-<label for="name">Full Name *</label>
-<input type="text" id="name" name="name" required placeholder="Your name">
-</div>
-<div class="form-group">
-<label for="company">Company / EPC Name *</label>
-<input type="text" id="company" name="company" required placeholder="Registered company name">
-</div>
-<div class="form-group">
-<label for="email">Email *</label>
-<input type="email" id="email" name="email" required placeholder="you@company.co.za">
-</div>
-<div class="form-group">
-<label for="phone">Phone *</label>
-<input type="tel" id="phone" name="phone" required placeholder="+27 XX XXX XXXX">
-</div>
-<div class="form-group">
-<label for="project_type">Project Type *</label>
-<select id="project_type" name="project_type" required>
-<option value="">Select project type</option>
-<option value="ppa">Power Purchase Agreement (PPA)</option>
-<option value="asset">Asset Finance / Term Loan</option>
-<option value="blended">Blended / Structured Capital</option>
-<option value="working">EPC Working Capital</option>
-<option value="green">Green Bond / ESG Finance</option>
-<option value="unsure">Unsure — advise me</option>
-</select>
-</div>
-<div class="form-group">
-<label for="capacity">Project Capacity (kWp) *</label>
-<select id="capacity" name="capacity" required>
-<option value="">Select capacity range</option>
-<option value="100-500">100 kWp – 500 kWp</option>
-<option value="500-1000">500 kWp – 1 MWp</option>
-<option value="1000-5000">1 MWp – 5 MWp</option>
-<option value="5000+">5 MWp+</option>
-</select>
-</div>
-<div class="form-group full">
-<label for="details">Project Details</label>
-<textarea id="details" name="details" rows="3" placeholder="Brief description: site location, offtaker type, current grid connection status, EPC experience..."></textarea>
-</div>
-<div class="form-group full" style="text-align:center;margin-top:0.5rem;">
-<input type="hidden" name="_subject" value="New Solar Project Funding Request - Solar Connector">
-<input type="text" name="_gotcha" style="display:none">
-<button type="submit" class="button" style="min-height:52px;padding:0 2.5rem;font-size:0.95rem;">
-<span class="material-symbols-outlined" style="color:white;font-size:1.1rem;">send</span>
-Submit for Funding Review
-</button>
-<p style="font-size:0.8rem;color:var(--on-surface-muted);margin-top:0.75rem;">No obligation. Response within 48 hours. All submissions are treated as strictly confidential.</p>
-</div>
-</form>
-</article>
-</div>
-</section>
+        <article class="pillar reveal">
+          <span class="p-num">Pillar 03</span>
+          <h3>Access to IPP Funding</h3>
+          <p>We provide access to specialist IPP funding — institutional capital, development finance, private credit and green bond pools — with tenors of 15 to 25 years. Retained programmes are managed on a performance and access fee basis.</p>
+          <ul>
+            <li>Institutional capital access</li>
+            <li>15–25 year terms</li>
+            <li>Performance &amp; access fee model</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 02 — MODELS ================= -->
+  <section id="models">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">02</span>
+        <div>
+          <p class="kicker">Capital solutions</p>
+          <h2>Funding, <em>structured</em> to the project.</h2>
+          <p>We provide access to zero-capex finance and structure the capital stack to the project. Every C&amp;I project carries a different offtake profile, risk appetite and timeline — and the EPC is paid on milestone either way.</p>
+        </div>
+      </div>
+
+      <div class="models">
+        <article class="model reveal">
+          <span class="m-num">01</span>
+          <div class="m-body">
+            <h3>Power Purchase Agreement</h3>
+            <p>Zero-capex model for offtakers. The IPP capital partner owns the asset for the term and sells power at a discount to grid tariff. The EPC is paid on milestone.</p>
+          </div>
+          <span class="m-tag">Zero Capex</span>
+        </article>
+
+        <article class="model reveal">
+          <span class="m-num">02</span>
+          <div class="m-body">
+            <h3>Asset Finance &amp; Term Lending</h3>
+            <p>Asset-backed lending for owners who want title. Competitive rates, flexible tenors up to 15 years, and full EPC milestone-based drawdowns.</p>
+          </div>
+          <span class="m-tag">Ownership</span>
+        </article>
+
+        <article class="model reveal">
+          <span class="m-num">03</span>
+          <div class="m-body">
+            <h3>Blended &amp; Structured Capital</h3>
+            <p>Senior debt, mezzanine and equity layered for multi-site portfolios — shopping malls, industrial parks and community schemes.</p>
+          </div>
+          <span class="m-tag">Layered</span>
+        </article>
+
+        <article class="model reveal">
+          <span class="m-num">04</span>
+          <div class="m-body">
+            <h3>EPC Working Capital</h3>
+            <p>Short-term liquidity for panel, inverter and balance-of-system procurement while milestone payments or grid connection clear.</p>
+          </div>
+          <span class="m-tag">Liquidity</span>
+        </article>
+
+        <article class="model reveal">
+          <span class="m-num">05</span>
+          <div class="m-body">
+            <h3>Green Bond &amp; ESG-Linked Finance</h3>
+            <p>Institutional green capital pools and sustainability-linked pricing for projects with verified carbon reduction metrics.</p>
+          </div>
+          <span class="m-tag">ESG</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 03 — EPC ================= -->
+  <section id="epc">
+    <div class="wrap">
+      <div class="epc-grid">
+        <div class="epc-intro reveal">
+          <p class="kicker">Turnkey delivery</p>
+          <h2>A full turnkey <em>EPC network</em>.</h2>
+          <p>Every project is delivered by an EPC we have vetted and worked with before — accredited, insured and accountable for the full scope from feasibility to O&amp;M.</p>
+          <span class="epc-note">SAPVIA-accredited · 500+ C&amp;I installations</span>
+        </div>
+
+        <ul class="scope">
+          <li class="reveal">
+            <span class="s-num">01</span>
+            <div>
+              <h4>Feasibility &amp; design</h4>
+              <p>Load profiling, yield modelling, structural and electrical design, and a bankable technical pack.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="s-num">02</span>
+            <div>
+              <h4>Procurement &amp; logistics</h4>
+              <p>Panels, inverters, mounting and balance-of-system sourced and landed against a fixed programme.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="s-num">03</span>
+            <div>
+              <h4>Construction &amp; commissioning</h4>
+              <p>Installation, testing and commissioning to SANS standards, with independent technical review.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="s-num">04</span>
+            <div>
+              <h4>Grid connection &amp; compliance</h4>
+              <p>NERSA registration, municipal approvals and grid connection agreements handled end to end.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="s-num">05</span>
+            <div>
+              <h4>Monitoring &amp; O&amp;M</h4>
+              <p>Remote monitoring, scheduled maintenance and performance guarantees for the life of the asset.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 04 — IPP ================= -->
+  <section class="ipp" id="ipp">
+    <div class="wrap">
+      <p class="kicker">Specialist IPP funding access</p>
+      <blockquote class="ipp-quote reveal">“We don’t install panels. We don’t sell inverters. We provide access to IPP funding and let the EPC <em>build it</em>.”</blockquote>
+
+      <div class="ipp-grid">
+        <p class="reveal">Solar Connector provides access to specialist IPP funding. We structure the capital stack, connect the project to institutional capital — development finance, private credit and green bond pools — and manage the retained programme for the full term.</p>
+        <p class="reveal">We work on a performance and access fee basis on retained programmes. The EPC is accountable for delivery. The IPP capital partner holds the asset. We manage the programme.</p>
+      </div>
+
+      <div class="ipp-stats reveal">
+        <div class="ipp-stat"><b>R2bn+</b><span>Committed pipeline</span></div>
+        <div class="ipp-stat"><b>15–25</b><span>Year capital terms</span></div>
+        <div class="ipp-stat"><b>100%</b><span>Offtake-backed revenue</span></div>
+      </div>
+      <p class="ipp-note reveal">Commercial model: performance and access fees on retained programmes.</p>
+    </div>
+  </section>
+
+  <!-- ================= 05 — PROCESS ================= -->
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">05</span>
+        <div>
+          <p class="kicker">How we work</p>
+          <h2>From briefing to <em>financial close</em>.</h2>
+          <p>A transparent four-stage process with institutional rigour at every gate. Retained programmes are performance and access fee based.</p>
+        </div>
+      </div>
+
+      <div class="steps">
+        <article class="step reveal">
+          <span class="s-num">01</span>
+          <h3>Project assessment</h3>
+          <p>We review the EPC proposal, site data and offtake agreement, and validate technical and commercial viability against funding criteria.</p>
+        </article>
+        <article class="step reveal">
+          <span class="s-num">02</span>
+          <h3>Structuring</h3>
+          <p>We match the project to the right capital stack — PPA, asset finance or blended — and negotiate terms that protect every party.</p>
+        </article>
+        <article class="step reveal">
+          <span class="s-num">03</span>
+          <h3>Due diligence</h3>
+          <p>Legal, technical and financial review. EPC compliance, NERSA approvals and grid connection agreements are coordinated in parallel.</p>
+        </article>
+        <article class="step reveal">
+          <span class="s-num">04</span>
+          <h3>Capital deployment</h3>
+          <p>Funds release in tranches against construction milestones. The EPC keeps cash flow; the offtaker saves from day one.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 06 — CONTACT ================= -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="contact-intro reveal">
+          <p class="kicker">Start the conversation</p>
+          <h2>Submit a project for <em>funding review</em>.</h2>
+          <p>Tell us about the site. We'll assess eligibility, structure options and revert within 48 hours with preliminary terms. Retained programmes are performance and access fee based.</p>
+
+          <div class="contact-detail">
+            <span>Phone</span>
+            <a href="tel:+27766473499">+27 76 647 3499</a>
+          </div>
+          <div class="contact-detail">
+            <span>Email</span>
+            <a href="mailto:victor@maribamedia.co.za">victor@maribamedia.co.za</a>
+          </div>
+          <div class="contact-detail" style="border-bottom:1px solid var(--rule);padding-bottom:1.1rem;">
+            <span>Partnership</span>
+            <p style="font-size:.86rem;color:var(--muted);margin:0;">In partnership with accredited private funders</p>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div id="formSuccess" class="form-success">
+            <h3>Project submitted</h3>
+            <p>Our funding team will review your submission and contact you within 48 hours with preliminary structuring options.</p>
+          </div>
+
+          <form id="projectForm" action="https://formspree.io/f/mrezgkvv" method="POST" class="form-grid">
+            <div class="field">
+              <label for="name">Full name *</label>
+              <input type="text" id="name" name="name" required placeholder="Your name">
+            </div>
+            <div class="field">
+              <label for="company">Company / EPC name *</label>
+              <input type="text" id="company" name="company" required placeholder="Registered company name">
+            </div>
+            <div class="field">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required placeholder="you@company.co.za">
+            </div>
+            <div class="field">
+              <label for="phone">Phone *</label>
+              <input type="tel" id="phone" name="phone" required placeholder="+27 XX XXX XXXX">
+            </div>
+            <div class="field">
+              <label for="project_type">Project type *</label>
+              <select id="project_type" name="project_type" required>
+                <option value="">Select project type</option>
+                <option value="ppa">Power Purchase Agreement (PPA)</option>
+                <option value="asset">Asset Finance / Term Loan</option>
+                <option value="blended">Blended / Structured Capital</option>
+                <option value="working">EPC Working Capital</option>
+                <option value="green">Green Bond / ESG Finance</option>
+                <option value="ipp">IPP Funding Access / Retained Programme</option>
+                <option value="unsure">Unsure — advise me</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="capacity">Project capacity (kWp) *</label>
+              <select id="capacity" name="capacity" required>
+                <option value="">Select capacity range</option>
+                <option value="100-500">100 kWp – 500 kWp</option>
+                <option value="500-1000">500 kWp – 1 MWp</option>
+                <option value="1000-5000">1 MWp – 5 MWp</option>
+                <option value="5000+">5 MWp+</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="details">Project details</label>
+              <textarea id="details" name="details" rows="3" placeholder="Site location, offtaker type, current grid connection status, EPC experience..."></textarea>
+            </div>
+
+            <input type="hidden" name="_subject" value="New Solar Project Funding Request - Solar Connector">
+            <input type="text" name="_gotcha" style="display:none">
+
+            <div class="form-actions">
+              <button type="submit" class="btn">Submit for Funding Review</button>
+              <p class="form-fineprint">No obligation. Response within 48 hours. All submissions are treated as strictly confidential. Retained programmes are performance and access fee based.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="footer">
-<div class="wrap">
-<div class="footer-top">
-<div class="footer-col">
-<a class="logo-lockup" href="#top" aria-label="Solar Connector home" style="margin-bottom:1rem;">
-<svg class="logo-mark" width="28" height="28" viewBox="0 0 100 100" fill="none" aria-hidden="true">
-<path d="M28 74 L50 26 L72 74" stroke="url(#logoGrad)" stroke-width="5" fill="none" stroke-linejoin="round"/>
-</svg>
-<span class="wordmark" style="font-size:0.95rem;">Solar Connector</span>
-</a>
-<p style="font-size:0.85rem;color:var(--on-surface-variant);line-height:1.6;">Connecting proven EPCs to bespoke funding for commercial and industrial solar projects across South Africa.</p>
-</div>
-<div class="footer-col">
-<h4>Funding</h4>
-<a href="#funding">PPA Structuring</a>
-<a href="#funding">Asset Finance</a>
-<a href="#funding">Blended Capital</a>
-<a href="#funding">Working Capital</a>
-</div>
-<div class="footer-col">
-<h4>Company</h4>
-<a href="#process">Our Process</a>
-<a href="#partners">Partners</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
-</div>
-<div class="footer-col">
-<h4>Contact</h4>
-<p>+27 76 647 3499</p>
-<p>victor@maribamedia.co.za</p>
-<p style="margin-top:1rem;font-size:0.8rem;color:var(--on-surface-muted);">In partnership with accredited private funders</p>
-</div>
-</div>
-<div class="footer-bottom">
-<p>&copy; 2026 Solar Connector. All rights reserved.</p>
-<p>SAPVIA Members' Partner &bull; POPIA Compliant</p>
-</div>
-</div>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-col footer-brand">
+        <a class="brand" href="#top" aria-label="Solar Connector home">
+          <svg class="brand-mark" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+            <rect width="100" height="100" fill="#14140F"/>
+            <path d="M28 74 L50 26 L72 74" stroke="#F6F4EE" stroke-width="6" fill="none" stroke-linejoin="round"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">Solar Connector</span>
+          </span>
+        </a>
+        <p>Access to zero-capex finance for C&amp;I solar, a full turnkey EPC network, and specialist IPP funding. Performance and access fee on retained programmes.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Funding</h4>
+        <a href="#models">Power Purchase Agreement</a>
+        <a href="#models">Asset Finance</a>
+        <a href="#models">Blended Capital</a>
+        <a href="#models">Working Capital</a>
+        <a href="#models">Green Bond Finance</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#epc">EPC Network</a>
+        <a href="#ipp">IPP Funding Access</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>+27 76 647 3499</p>
+        <p>victor@maribamedia.co.za</p>
+        <p style="margin-top:.9rem;font-size:.78rem;color:var(--muted);">In partnership with accredited private funders</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Solar Connector. All rights reserved.</p>
+      <p>SAPVIA Members' Partner &bull; POPIA Compliant</p>
+    </div>
+  </div>
 </footer>
 
-<a class="whatsapp" href="https://wa.me/27766473499?text=Hi%20Solar%20Connector%2C%20I%20have%20a%20C%26I%20solar%20project%20for%20funding%20review." target="_blank" rel="noopener" aria-label="Contact us on WhatsApp">
-<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 6.062c-3.411 0-6.188 2.777-6.188 6.189 0 1.21.377 2.336 1.019 3.273l-.656 2.393 2.45-.64c.905.515 1.95.815 3.064.815 3.411 0 6.188-2.777 6.188-6.189 0-3.412-2.777-6.189-6.188-6.189zM15.523 14.854c-.216.608-1.246 1.107-1.712 1.147-.466.04-1.045.205-3.045-.63-2.001-.837-3.214-2.883-3.314-3.018-.1-.135-.853-1.134-.853-2.162 0-1.028.535-1.534.724-1.737.189-.203.411-.253.548-.253.136 0 .273 0 .393.006.126.006.297-.047.466.36.17.406.58 1.414.631 1.516.051.101.085.22.017.356-.068.135-.102.22-.203.339-.101.118-.213.265-.304.356-.101.101-.203.21-.085.412.119.202.527.871 1.131 1.408.777.691 1.43.906 1.633 1.008.203.101.321.085.44-.051.118-.135.514-.601.65-.806.135-.203.271-.169.456-.101.186.068 1.177.555 1.38.657.203.101.339.152.389.237.05.084.05.49-.166 1.098z"/></svg>
+<a class="wa" href="https://wa.me/27766473499?text=Hi%20Solar%20Connector%2C%20I%20have%20a%20C%26I%20solar%20project%20for%20funding%20review." target="_blank" rel="noopener" aria-label="Contact us on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 6.062c-3.411 0-6.188 2.777-6.188 6.189 0 1.21.377 2.336 1.019 3.273l-.656 2.393 2.45-.64c.905.515 1.95.815 3.064.815 3.411 0 6.188-2.777 6.188-6.189 0-3.412-2.777-6.189-6.188-6.189zM15.523 14.854c-.216.608-1.246 1.107-1.712 1.147-.466.04-1.045.205-3.045-.63-2.001-.837-3.214-2.883-3.314-3.018-.1-.135-.853-1.134-.853-2.162 0-1.028.535-1.534.724-1.737.189-.203.411-.253.548-.253.136 0 .273 0 .393.006.126.006.297-.047.466.36.17.406.58 1.414.631 1.516.051.101.085.22.017.356-.068.135-.102.22-.203.339-.101.118-.213.265-.304.356-.101.101-.203.21-.085.412.119.202.527.871 1.131 1.408.777.691 1.43.906 1.633 1.008.203.101.321.085.44-.051.118-.135.514-.601.65-.806.135-.203.271-.169.456-.101.186.068 1.177.555 1.38.657.203.101.339.152.389.237.05.084.05.49-.166 1.098z"/></svg>
 </a>
 
 <script>
 (function(){
-var toggle=document.querySelector(".mobile-toggle");
-var panel=document.getElementById("mobile-menu");
-if(toggle&&panel){
-toggle.addEventListener("click",function(){
-var open=panel.classList.toggle("open");
-toggle.setAttribute("aria-expanded",String(open));
-var icon=toggle.querySelector(".material-symbols-outlined");
-if(icon)icon.textContent=open?"close":"menu";
-});
-panel.querySelectorAll("a").forEach(function(link){
-link.addEventListener("click",function(){
-panel.classList.remove("open");
-toggle.setAttribute("aria-expanded","false");
-var icon=toggle.querySelector(".material-symbols-outlined");
-if(icon)icon.textContent="menu";
-});
-});
-}
+  var toggle = document.querySelector('.menu-toggle');
+  var panel = document.getElementById('mobile-menu');
+  if(toggle && panel){
+    toggle.addEventListener('click', function(){
+      var open = panel.classList.toggle('open');
+      toggle.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    panel.querySelectorAll('a').forEach(function(link){
+      link.addEventListener('click', function(){
+        panel.classList.remove('open');
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
 
-var revealItems=document.querySelectorAll(".reveal,.slide-in-left");
-if("IntersectionObserver"in window){
-var revealObserver=new IntersectionObserver(function(entries){
-entries.forEach(function(entry){
-if(entry.isIntersecting){
-entry.target.classList.add("in-view");
-revealObserver.unobserve(entry.target);
-}
-});
-},{threshold:0.1,rootMargin:"0px 0px -40px 0px"});
-revealItems.forEach(function(item){revealObserver.observe(item);});
-}else{
-revealItems.forEach(function(item){item.classList.add("in-view");});
-}
+  var revealItems = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          obs.unobserve(entry.target);
+        }
+      });
+    },{threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    revealItems.forEach(function(item){ obs.observe(item); });
+  } else {
+    revealItems.forEach(function(item){ item.classList.add('in'); });
+  }
 
-var nav=document.querySelector(".nav");
-var scrollHandler=function(){
-if(window.scrollY>15)nav.classList.add("scrolled");
-else nav.classList.remove("scrolled");
-};
-window.addEventListener("scroll",scrollHandler,{passive:true});
-scrollHandler();
+  var masthead = document.getElementById('masthead');
+  var onScroll = function(){
+    if(window.scrollY > 12) masthead.classList.add('scrolled');
+    else masthead.classList.remove('scrolled');
+  };
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
 
-document.querySelectorAll('a[href^="#"]').forEach(function(anchor){
-anchor.addEventListener("click",function(e){
-var targetId=this.getAttribute("href");
-if(targetId==="#")return;
-var target=document.querySelector(targetId);
-if(target){
-e.preventDefault();
-var offset=document.querySelector(".nav").offsetHeight+16;
-window.scrollTo({top:target.offsetTop-offset,behavior:"smooth"});
-}
-});
-});
-
-var form=document.getElementById("projectForm");
-var successDiv=document.getElementById("formSuccess");
-if(form){
-form.addEventListener("submit",async function(e){
-e.preventDefault();
-var btn=form.querySelector('button[type="submit"]');
-var originalText=btn.innerHTML;
-btn.disabled=true;
-btn.innerHTML='<span class="material-symbols-outlined" style="color:white;font-size:1.1rem;">hourglass_top</span> Submitting...';
-var fd=new FormData(form);
-try{
-var resp=await fetch(form.action,{method:"POST",body:fd,headers:{"Accept":"application/json"}});
-if(resp.ok){
-form.style.display="none";
-successDiv.classList.add("visible");
-successDiv.scrollIntoView({behavior:"smooth",block:"center"});
-form.reset();
-}else{
-throw new Error("Form error");
-}
-}catch(err){
-alert("Submission error. Please try again or contact us directly at victor@maribamedia.co.za");
-}finally{
-btn.disabled=false;
-btn.innerHTML=originalText;
-}
-});
-}
+  var form = document.getElementById('projectForm');
+  var successDiv = document.getElementById('formSuccess');
+  if(form){
+    form.addEventListener('submit', async function(e){
+      e.preventDefault();
+      var btn = form.querySelector('button[type="submit"]');
+      var original = btn.innerHTML;
+      btn.disabled = true;
+      btn.innerHTML = 'Submitting…';
+      var fd = new FormData(form);
+      try{
+        var resp = await fetch(form.action, {method:'POST', body:fd, headers:{'Accept':'application/json'}});
+        if(resp.ok){
+          form.style.display = 'none';
+          successDiv.classList.add('visible');
+          successDiv.scrollIntoView({behavior:'smooth', block:'center'});
+          form.reset();
+        } else {
+          throw new Error('Form error');
+        }
+      } catch(err){
+        alert('Submission error. Please try again or contact us directly at victor@maribamedia.co.za');
+      } finally {
+        btn.disabled = false;
+        btn.innerHTML = original;
+      }
+    });
+  }
 })();
 </script>
-
 </body>
 </html>
